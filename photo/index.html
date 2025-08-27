@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magic Photography - Premium Portfolio</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="iconn.jpg">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="nav-container">
+            <a href="#home" class="logo">
+                <div class="logo-icon">M</div>
+                <div class="logo-text">
+                    <h1>Magic</h1>
+                    <p>Photography</p>
+                </div>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-carousel" id="heroCarousel">
+            <div class="hero-slide active">
+                <img src="https://images.unsplash.com/photo-1606216794074-735e91aa2c92?ixlib=rb-4.0.3&auto=format&fit=crop&w=2400&q=80" alt="Wedding Photography">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-slide">
+                <img src="boys.jpg" alt="Fashion Photography">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-slide">
+                <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?ixlib=rb-4.0.3&auto=format&fit=crop&w=2400&q=80" alt="Portrait Photography">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-slide">
+                <img src="https://images.unsplash.com/photo-1469371670807-013ccf25f16a?ixlib=rb-4.0.3&auto=format&fit=crop&w=2400&q=80" alt="Editorial Photography">
+                <div class="hero-overlay"></div>
+            </div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                Capturing
+                <span class="text-gradient">Moments</span><br>
+                That Matter
+            </h1>
+            <p class="hero-subtitle">
+                Wedding and fashion photography with an editorial approach, 
+                creating timeless images that tell your unique story.
+            </p>
+            <div class="hero-buttons">
+                <a href__="#portfolio" class="btn btn-primary">
+                    View Portfolio
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href__="#contact" class="btn btn-outline">
+                    Start Your Journey
+                </a>
+            </div>
+        </div>
+        <div class="hero-indicators" id="heroIndicators">
+            <span class="indicator active" data-slide="0"></span>
+            <span class="indicator" data-slide="1"></span>
+            <span class="indicator" data-slide="2"></span>
+            <span class="indicator" data-slide="3"></span>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title fade-in">Featured Work</h2>
+                <p class="section-subtitle fade-in">
+                    A curated selection of recent projects showcasing the artistry and 
+                    emotion captured through the lens.
+                </p>
+            </div>
+            <div class="portfolio-grid fade-in">
+                <div class="portfolio-item" data-category="wedding">
+                    <div class="category-badge badge-wedding">Wedding</div>
+                    <img src="https://images.unsplash.com/photo-1606216794074-735e91aa2c92?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Elegant Garden Wedding">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h3>Elegant Garden Wedding</h3>
+                            <p>Chennai, TN • 2024</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="fashion">
+                    <div class="category-badge badge-fashion">Fashion</div>
+                    <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Metropolitan Fashion Editorial">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h3>Metropolitan Fashion Editorial</h3>
+                            <p>Trichy, TN • 2024</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="portrait">
+                    <div class="category-badge badge-portrait">Portrait</div>
+                    <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Intimate Portrait Session">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h3>Intimate Portrait Session</h3>
+                            <p>Ooty, IN • 2024</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="wedding">
+                    <div class="category-badge badge-wedding">Wedding</div>
+                    <img src="https://images.unsplash.com/photo-1469371670807-013ccf25f16a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Sunset Beach Ceremony">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h3>Sunset Beach Ceremony</h3>
+                            <p>Salem, TN • 2024</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="fashion">
+                    <div class="category-badge badge-fashion">Fashion</div>
+                    <img src="beautiful-african-woman-monochrome-portrait_23-2151436128 (2).jpeg" alt="Avant-Garde Fashion Series">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h3>Avant-Garde Fashion Series</h3>
+                            <p>Covai, TN • 2023</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="portrait">
+                    <div class="category-badge badge-portrait">Portrait</div>
+                    <img src="WhatsApp Image 2025-08-27 at 21.14.15_e41420d3.jpg" alt="Corporate Executive Portraits">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h3>Corporate Executive Portraits</h3>
+                            <p>Chennai, TN • 2024</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div style="text-align: center;">
+                <button class="btn btn-primary" id="show3DGallery">
+                    Experience 3D Gallery
+                    <i class="fas fa-cube"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3D Gallery Section -->
+    <section id="gallery3d-section" class="gallery-3d-container hidden">
+        <button class="btn btn-secondary gallery-toggle-btn" id="hide3DGallery">
+            <i class="fas fa-arrow-left"></i> Back to Portfolio
+        </button>
+        <div id="gallery3d"></div>
+        <div class="gallery-controls">
+            <button class="control-btn" id="zoomIn" title="Zoom In">
+                <i class="fas fa-search-plus"></i>
+            </button>
+            <button class="control-btn" id="zoomOut" title="Zoom Out">
+                <i class="fas fa-search-minus"></i>
+            </button>
+            <button class="control-btn" id="resetView" title="Reset View">
+                <i class="fas fa-redo"></i>
+            </button>
+        </div>
+        <div class="gallery-info">
+            <h3 id="galleryImageTitle">Image 1 of 6</h3>
+            <p>Click and drag to explore • Use mouse wheel to zoom • Click images to select</p>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title fade-in">Services</h2>
+                <p class="section-subtitle fade-in">
+                    Specialized photography services tailored to capture your vision 
+                    with artistry and precision.
+                </p>
+            </div>
+            <div class="services-grid fade-in">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Wedding Photography</h3>
+                    <p>Capturing the beauty, emotion, and joy of your special day with an artistic, documentary approach.</p>
+                    <ul class="service-features">
+                        <li>Full day coverage</li>
+                        <li>Engagement sessions</li>
+                        <li>Editorial style</li>
+                        <li>Digital gallery</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <h3>Fashion & Editorial</h3>
+                    <p>High-fashion photography that tells stories through striking visuals and creative composition.</p>
+                    <ul class="service-features">
+                        <li>Fashion shoots</li>
+                        <li>Editorial work</li>
+                        <li>Brand campaigns</li>
+                        <li>Model portfolios</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Portrait Sessions</h3>
+                    <p>Intimate portraits that reveal the authentic personality and essence of each individual.</p>
+                    <ul class="service-features">
+                        <li>Individual portraits</li>
+                        <li>Couple sessions</li>
+                        <li>Family photography</li>
+                        <li>Professional headshots</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </div>
+                    <h3>Event Photography</h3>
+                    <p>Documenting special occasions and corporate events with attention to detail and storytelling.</p>
+                    <ul class="service-features">
+                        <li>Corporate events</li>
+                        <li>Private parties</li>
+                        <li>Brand launches</li>
+                        <li>Special occasions</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="about-grid fade-in">
+                <div class="about-text">
+                    <h2>About Magic</h2>
+                    <p>
+                        With over a decade of experience in wedding and fashion photography, 
+                        I believe in capturing not just moments, but the emotions and stories 
+                        that make each occasion truly unique.
+                    </p>
+                    <p>
+                        My approach combines editorial sophistication with documentary authenticity, 
+                        creating timeless images that preserve the essence of life's most precious moments.
+                    </p>
+                    <a href__="#contact" class="btn btn-primary">Let's Create Together</a>
+                </div>
+                <div class="about-image">
+                    <img src="wedding-86_15_479675-172620044610557.jpeg" alt="magic span">
+                    <div class="about-accent"></div>
+                </div>
+            </div>
+            
+            <div class="section-header" style="margin-top: 5rem;">
+                <h2 class="section-title fade-in">Recognition & Achievements</h2>
+                <p class="section-subtitle fade-in">
+                    Honored to be recognized by industry leaders and trusted by clients worldwide.
+                </p>
+            </div>
+            <div class="achievements-grid fade-in">
+                <div class="achievement-item">
+                    <div class="achievement-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>Featured in Vogue</h3>
+                    <p>Editorial work featured in Vogue Magazine</p>
+                </div>
+                <div class="achievement-item">
+                    <div class="achievement-icon">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <h3>50+ Weddings</h3>
+                    <p>Captured over 500 wedding celebrations</p>
+                </div>
+                <div class="achievement-item">
+                    <div class="achievement-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3>Award Winner</h3>
+                    <p>International Wedding Photography Awards</p>
+                </div>
+                <div class="achievement-item">
+                    <div class="achievement-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Global Reach</h3>
+                    <p>Photography sessions across 15 countries</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title fade-in">Let's Create Something Beautiful</h2>
+                <p class="section-subtitle fade-in">
+                    Ready to capture your story? I'd love to hear about your vision and 
+                    discuss how we can bring it to life through photography.
+                </p>
+            </div>
+            <div class="contact-grid fade-in">
+                <div class="contact-form">
+                    <h3 style="margin-bottom: 2rem; font-size: 2rem; font-weight: 300;">Start Your Journey</h3>
+                    <form id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone">
+                            </div>
+                            <div class="form-group">
+                                <label for="eventType">Photography Type *</label>
+                                <select id="eventType" name="eventType" required>
+                                    <option value="">Select photography type</option>
+                                    <option value="wedding">Wedding</option>
+                                    <option value="fashion">Fashion</option>
+                                    <option value="portrait">Portrait</option>
+                                    <option value="editorial">Editorial</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="eventDate">Event/Shoot Date</label>
+                                <input type="date" id="eventDate" name="eventDate">
+                            </div>
+                            <div class="form-group">
+                                <label for="location">Location</label>
+                                <input type="text" id="location" name="location" placeholder="City, State/Country">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="budget">Budget Range</label>
+                            <select id="budget" name="budget">
+                                <option value="">Select your budget range</option>
+                                <option value="5k-10k">$5,000 - $10,000</option>
+                                <option value="10k-20k">$10,000 - $20,000</option>
+                                <option value="20k-35k">$20,000 - $35,000</option>
+                                <option value="35k+">$35,000+</option>
+                                <option value="custom">Custom</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Tell Me About Your Vision *</label>
+                            <textarea id="message" name="message" rows="6" placeholder="Share your vision, inspiration, and any specific requirements..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">
+                            Send Inquiry
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+                <div class="contact-info">
+                    <h3 style="margin-bottom: 2rem; font-size: 1.5rem; font-weight: 300;">Get In Touch</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>Webque_Techzi@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+91 9363055985</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Based In</h4>
+                            <p>Tamilnadu,India</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Response Time</h4>
+                            <p>Within 24 hours</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <div style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 1.5rem;">
+                    <div class="logo-icon" style="width: 24px; height: 24px; font-size: 0.7rem;">M</div>
+                    <h3>Magic</h3>
+                </div>
+                <p>
+                    Capturing life's most precious moments through the art of photography. 
+                    Specializing in wedding and fashion photography with an editorial approach.
+                </p>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/webque_techzi/?next=%2F&hl=en"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fas fa-envelope"></i></a>
+                    <a href="tel:+9363055985"><i class="fas fa-phone"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul>
+                    <li>Wedding Photography</li>
+                    <li>Fashion & Editorial</li>
+                    <li>Portrait Sessions</li>
+                    <li>Event Photography</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>Webque_Techzi@gmail.com</p>
+                <p>+91 9363055985</p>
+                <p>Based in Tamilnadu & India</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Magic Photography & Webque_Techzi. All rights reserved. | Crafted with passion and precision</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+</body>
+</html>
